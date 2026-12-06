@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://order.hanulservices.com/sitemap.xml
